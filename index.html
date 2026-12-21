@@ -656,6 +656,45 @@
           ]
         },
         {
+          name: "Waiting For You MV",
+          cover: "./assets/gallery/waiting-for-you/DSC04612.webp",
+          photos: [
+            "./assets/gallery/waiting-for-you/DSC04612.webp",
+            "./assets/gallery/waiting-for-you/DSC04588.webp",
+            "./assets/gallery/waiting-for-you/DSC04576.webp",
+            "./assets/gallery/waiting-for-you/DSC04577.webp",
+            "./assets/gallery/waiting-for-you/DSC04582.webp",
+            "./assets/gallery/waiting-for-you/DSC04594.webp",
+            "./assets/gallery/waiting-for-you/DSC04597.webp",
+            "./assets/gallery/waiting-for-you/DSC04603.webp",
+            "./assets/gallery/waiting-for-you/DSC04608.webp",
+            "./assets/gallery/waiting-for-you/DSC04626.webp",
+            "./assets/gallery/waiting-for-you/DSC04641.webp",
+            "./assets/gallery/waiting-for-you/DSC04726.webp",
+            "./assets/gallery/waiting-for-you/DSC04762.webp",
+            "./assets/gallery/waiting-for-you/DSC04791.webp",
+            "./assets/gallery/waiting-for-you/DSC04812.webp",
+            "./assets/gallery/waiting-for-you/DSC04814.webp",
+            "./assets/gallery/waiting-for-you/DSC04892.webp",
+            "./assets/gallery/waiting-for-you/DSC04907.webp",
+            "./assets/gallery/waiting-for-you/DSC04912.webp",
+            "./assets/gallery/waiting-for-you/DSC04922.webp",
+            "./assets/gallery/waiting-for-you/DSC05269.webp",
+            "./assets/gallery/waiting-for-you/DSC05005.webp",
+            "./assets/gallery/waiting-for-you/DSC05020.webp",
+            "./assets/gallery/waiting-for-you/DSC05039.webp",
+            "./assets/gallery/waiting-for-you/DSC05044.webp",
+            "./assets/gallery/waiting-for-you/DSC05082.webp",
+            "./assets/gallery/waiting-for-you/DSC05117.webp",
+            "./assets/gallery/waiting-for-you/DSC05152.webp",
+            "./assets/gallery/waiting-for-you/DSC05201.webp",
+            "./assets/gallery/waiting-for-you/DSC04973.webp",
+            "./assets/gallery/waiting-for-you/DSC05249.webp",
+            "./assets/gallery/waiting-for-you/DSC05281.webp",
+            "./assets/gallery/waiting-for-you/DSC05488.webp"
+          ]
+        },
+        {
           name: "Velvet Hour",
           cover: "./assets/gallery/lougne/lougne-5.webp",
           photos: [
@@ -719,7 +758,7 @@
 
       let activeMode = 0;
       let wasSwiped = false;
-      const PHOTO_PER_PAGE = 8;
+      const PHOTO_PER_PAGE = 12;
       const REEL_PER_PAGE = 9;
       let photoPage = 0;
       let reelPage = 0;
@@ -798,6 +837,15 @@
         });
 
         syncBentoPager();
+        syncSwipeHeight();
+      }
+
+      function syncSwipeHeight() {
+        const vp = document.getElementById("swipeViewport");
+        const activeGrid = document.getElementById(activeMode === 0 ? "photoGrid" : "reelGrid");
+        if (!vp || !activeGrid) return;
+        const h = activeGrid.offsetHeight;
+        if (h > 0) vp.style.height = h + "px";
       }
 
       function syncUnderline() {
@@ -819,6 +867,7 @@
         document.getElementById("tabReel").setAttribute("aria-selected", mode === 1);
         syncUnderline();
         syncBentoPager();
+        syncSwipeHeight();
       }
 
       function initHorizontalSwipe() {
@@ -1492,11 +1541,15 @@
         });
       }
 
-      window.addEventListener("resize", syncUnderline);
+      window.addEventListener("resize", () => {
+        syncUnderline();
+        syncSwipeHeight();
+      });
       window.addEventListener("load", () => {
         document.fonts.ready.then(() => {
           renderShowcase();
           syncUnderline();
+          requestAnimationFrame(syncSwipeHeight);
           initHorizontalSwipe();
           playOpeningIntro();
           initBTSDrag();
