@@ -1,14 +1,13 @@
 User-agent: *
 Allow: /
 
-# Không index thư mục nội bộ
-Disallow: /src/
-Disallow: /public/
+# Không index thư mục cấu hình nội bộ
+Disallow: /.agents/
+Disallow: /.claude/
 
 # Ưu tiên crawl ảnh portfolio
 User-agent: Googlebot-Image
 Allow: /assets/gallery/
 Allow: /assets/about/
-Allow: /assets/projects/
 
 Sitemap: https://minhvo-soni.github.io/sitemap.xml

@@ -4,49 +4,68 @@
 
   <url>
     <loc>https://minhvo-soni.github.io/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/figma-preview.png</image:loc>
-      <image:title>SONI - Vo Quang Minh - Nhiep Anh Su Kien tai Da Lat</image:title>
-      <image:caption>Portfolio nhiep anh chuyen nghiep cua Vo Quang Minh (SONI) tai Da Lat, Viet Nam</image:caption>
+      <image:loc>https://minhvo-soni.github.io/og-preview.png</image:loc>
+      <image:title>Soni — Image &amp; Motion</image:title>
+      <image:caption>Portfolio Photography &amp; Filmmaking của Võ Quang Minh (Soni) tại Lâm Đồng, Việt Nam</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/white-palace/DSC09459.jpg</image:loc>
-      <image:title>Silhouette and Silence - Fashion Model Portrait tai Golden Sun Hotel</image:title>
-      <image:caption>Bo anh chan dung thoi trang sang trong tai Golden Sun Hotel, Da Lat</image:caption>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/Ch%C4%83m%20Hoa%20MV/Poster-cham-hoa.webp</image:loc>
+      <image:title>Chăm Hoa MV — Soni Image &amp; Motion</image:title>
+      <image:caption>Behind the Scenes &amp; Still Photography cho MV Chăm Hoa — MONO</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/white-palace/DSC09492.jpg</image:loc>
-      <image:title>Net Tinh Khoi - Chan dung thoi trang Golden Sun Hotel Da Lat</image:title>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/white-palace/DSC09459.webp</image:loc>
+      <image:title>Silhouette &amp; Silence — Fashion &amp; Portrait</image:title>
+      <image:caption>Bộ ảnh chân dung thời trang tối giản — Soni Image &amp; Motion</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/golden-sun/1/DSC06388.jpg</image:loc>
-      <image:title>Golden Sun Hotel Da Lat - Nhiep anh su kien va tiec cuoi</image:title>
-      <image:caption>Chup anh su kien, hoi nghi va tiec cuoi tai Golden Sun Hotel Da Lat</image:caption>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/golden-sun/1/Poster.webp</image:loc>
+      <image:title>Hotel Atmosphere — Hospitality Photography</image:title>
+      <image:caption>Nhiếp ảnh không gian khách sạn và kiến trúc hospitality tại Golden Sun Hotel</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/gem-center/gem-1.jpg</image:loc>
-      <image:title>Gem Center - Nhiep anh tiec cuoi va su kien TP.HCM</image:title>
-      <image:caption>Chup anh tiec cuoi va su kien tai Gem Center, TP. Ho Chi Minh</image:caption>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/Drinkery/bia.webp</image:loc>
+      <image:title>Drinkery — F&amp;B &amp; Bar Photography</image:title>
+      <image:caption>Nhiếp ảnh đồ uống, không gian bar và ánh sáng F&amp;B</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/lougne/lougne-1.jpg</image:loc>
-      <image:title>Golden Sun Lounge - Nhiep anh khong gian am thuc cao cap</image:title>
-      <image:caption>Chup anh khong gian lounge va am thuc cao cap tai Golden Sun</image:caption>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/Gem/76.webp</image:loc>
+      <image:title>Symphony of Lights — Event Photography</image:title>
+      <image:caption>Nhiếp ảnh sự kiện, ánh sáng sân khấu và trình diễn</image:caption>
     </image:image>
 
     <image:image>
-      <image:loc>https://minhvo-soni.github.io/assets/gallery/golden-sun-mangden/mangden-1.jpg</image:loc>
-      <image:title>Golden Sun Mang Den - Nhiep anh resort thien nhien Kon Tum</image:title>
-      <image:caption>Chup anh resort cao cap tai Mang Den, Kon Tum</image:caption>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/waiting-for-you/DSC04612.webp</image:loc>
+      <image:title>Waiting For You MV — Behind the Scenes</image:title>
+      <image:caption>Bộ ảnh hậu trường và still photography cho MV Waiting For You</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/lougne/lougne-5.webp</image:loc>
+      <image:title>Velvet Hour — Golden Lounge</image:title>
+      <image:caption>Nhiếp ảnh không gian lounge và ẩm thực cao cấp</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/golden-sun-mangden/mangden-10.webp</image:loc>
+      <image:title>Concept Menu — F&amp;B &amp; Resort Photography</image:title>
+      <image:caption>Nhiếp ảnh ẩm thực và không gian Golden Sun Măng Đen</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://minhvo-soni.github.io/assets/gallery/gem-center/gem-2.webp</image:loc>
+      <image:title>Gem Center Weddings — Wedding &amp; Event Photography</image:title>
+      <image:caption>Nhiếp ảnh tiệc cưới và sự kiện tại Gem Center, TP. Hồ Chí Minh</image:caption>
     </image:image>
 
   </url>
