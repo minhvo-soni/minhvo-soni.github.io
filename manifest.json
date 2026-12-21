@@ -1,15 +1,15 @@
 {
-  "name": "SONI — Nhiếp Ảnh & Media",
-  "short_name": "SONI",
-  "description": "Portfolio của Võ Quang Minh — nhiếp ảnh gia & chiến lược gia truyền thông số tại Đà Lạt.",
+  "name": "Soni — Image & Motion",
+  "short_name": "Soni",
+  "description": "Photography & Filmmaking — Event, Hospitality, F&B, Portrait & Behind the Scenes tại Việt Nam.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "orientation": "any",
   "lang": "vi",
-  "categories": ["photography", "portfolio", "media"],
+  "categories": ["photography", "portfolio"],
   "icons": [
     {
       "src": "/favicon.svg",
@@ -32,9 +32,10 @@
   ],
   "screenshots": [
     {
-      "src": "/figma-preview.png",
+      "src": "/og-preview.png",
+      "sizes": "1200x630",
       "type": "image/png",
-      "label": "SONI Portfolio — Trang Chủ"
+      "label": "Soni — Image & Motion"
     }
   ]
 }
