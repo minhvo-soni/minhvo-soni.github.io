@@ -585,6 +585,7 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
 .photo-masonry .t5 { grid-column: span 5; grid-row: span 1; }
 .photo-masonry .t6 { grid-column: span 5; grid-row: span 1; }
 .photo-masonry .t7 { grid-column: span 7; grid-row: span 1; }
+.photo-masonry .t7 img { object-position: 50% 40%; }
 .photo-masonry .t8 { grid-column: span 8; grid-row: span 1; }
 .photo-masonry .t9 { grid-column: span 4; grid-row: span 1; }
 .photo-masonry .t9 img {
