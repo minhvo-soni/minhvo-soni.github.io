@@ -596,6 +596,7 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   transform: scale(1.09);
 }
 .photo-masonry .t10 { grid-column: span 5; grid-row: span 1; }
+.photo-masonry .t10 img { object-position: 5% 53%; }
 .photo-masonry .t11 { grid-column: span 7; grid-row: span 1; }
 
 .topic-card img {
