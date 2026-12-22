@@ -1161,6 +1161,20 @@ body.theme-light .bc-card:hover {
   text-transform: uppercase;
   color: var(--muted);
 }
+.footer-seo-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+.footer-seo-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-seo-nav a:hover {
+  color: var(--fg);
+}
 
 /* ── Quiet Exhibition Sheet & Archive Overlay ── */
 .album-backdrop {
