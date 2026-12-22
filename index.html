@@ -612,11 +612,11 @@
         },
         {
           name: "Drinkery",
-          cover: "./assets/gallery/Drinkery/bia.webp",
+          cover: "./assets/gallery/Drinkery/1.webp",
           photos: [
+            "./assets/gallery/Drinkery/1.webp",
             "./assets/gallery/Drinkery/bia.webp",
             "./assets/gallery/Drinkery/DSC09775.webp",
-            "./assets/gallery/Drinkery/1.webp",
             "./assets/gallery/Drinkery/2.webp",
             "./assets/gallery/Drinkery/3.webp",
             "./assets/gallery/Drinkery/4.webp",
@@ -740,6 +740,14 @@
             "./assets/gallery/gem-center/gem-12.webp",
             "./assets/gallery/gem-center/gem-13.webp"
           ]
+        },
+        {
+          name: "Sayuri Dining",
+          cover: "./assets/gallery/tha-gat/DSC09724.webp",
+          photos: [
+            "./assets/gallery/tha-gat/DSC09724.webp",
+            "./assets/gallery/tha-gat/DSC09669.webp"
+          ]
         }
       ];
 
@@ -799,7 +807,6 @@
               <article class="topic-card t${localIdx}" onclick="if (!wasSwiped) openAlbum(${realIdx})">
                 <img src="${t.cover}" alt="${t.name}" loading="lazy" decoding="async" />
                 <div class="topic-scrim">
-                  <div class="topic-plus">+</div>
                   <div class="topic-meta">
                     <div class="topic-title">${t.name}</div>
                   </div>
@@ -819,7 +826,6 @@
               <article class="reel-card r${localIdx}" onclick="if (!wasSwiped) openReelZoom(${realIdx})">
                 <video muted loop playsinline preload="metadata" ${r.poster ? `poster="${r.poster}"` : ""} src="${r.src}"></video>
                 <div class="reel-scrim">
-                  <div class="reel-play">▶</div>
                   <div class="reel-meta">
                     <div class="reel-brand">${r.brand}</div>
                     <div class="reel-title">${r.title}</div>
@@ -1018,7 +1024,6 @@
             <article class="topic-card" onclick="closeArchive(); setTimeout(() => openAlbum(${idx}), 120)">
               <img src="${t.cover}" alt="${t.name}" loading="lazy" decoding="async" />
               <div class="topic-scrim">
-                <div class="topic-plus">+</div>
                 <div class="topic-meta">
                   <div class="topic-title">${t.name}</div>
                 </div>
@@ -1032,7 +1037,6 @@
             <article class="reel-card" onclick="closeArchive(); setTimeout(() => openReelZoom(${idx}), 120)">
               <video muted loop playsinline preload="metadata" ${r.poster ? `poster="${r.poster}"` : ""} src="${r.src}"></video>
               <div class="reel-scrim">
-                <div class="reel-play">▶</div>
                 <div class="reel-meta">
                   <div class="reel-brand">${r.brand}</div>
                   <div class="reel-title">${r.title}</div>
