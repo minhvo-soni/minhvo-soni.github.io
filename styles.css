@@ -672,12 +672,10 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   }
 }
 
-/* Panel 2: Reel — Compact Editorial Bento Option 2 (Independent Fixed Height, 4px Gap) */
+/* Panel 2: Reel — Compact 7-Column Uniform 9:16 Grid (4px Gap) */
 .reel-grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  grid-template-rows: 1.12fr 1.12fr 1fr;
-  height: calc(4 * clamp(175px, 20vw, 270px) + 12px);
+  grid-template-columns: repeat(7, 1fr);
   gap: 4px;
 }
 .reel-card {
@@ -686,19 +684,7 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   background: #0d0d0d;
   cursor: pointer;
   width: 100%;
-  height: 100%;
-}
-.reel-grid .r0 { grid-column: span 5; grid-row: span 2; }
-.reel-grid .r1 { grid-column: span 4; grid-row: span 1; }
-.reel-grid .r2 { grid-column: span 3; grid-row: span 1; }
-.reel-grid .r3 { grid-column: span 3; grid-row: span 1; }
-.reel-grid .r4 { grid-column: span 4; grid-row: span 1; }
-.reel-grid .r5,
-.reel-grid .r6,
-.reel-grid .r7,
-.reel-grid .r8 {
-  grid-column: span 3;
-  grid-row: span 1;
+  aspect-ratio: 9 / 16;
 }
 .reel-card video {
   width: 100%;
@@ -717,13 +703,13 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   background: linear-gradient(
     to top,
     rgba(5, 5, 5, 0.8) 0%,
-    rgba(5, 5, 5, 0.25) 45%,
-    rgba(5, 5, 5, 0.14) 100%
+    rgba(5, 5, 5, 0.22) 45%,
+    rgba(5, 5, 5, 0.1) 100%
   );
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 18px;
+  padding: 12px;
   color: #ffffff;
   opacity: 0;
   transition: opacity 0.32s ease;
@@ -736,8 +722,8 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%) scale(0.84);
-  width: 46px;
-  height: 46px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.48);
   background: rgba(5, 5, 5, 0.36);
@@ -745,7 +731,7 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
+  font-size: 11px;
   padding-left: 2px;
   transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -760,32 +746,26 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   transform: translateY(0);
 }
 .reel-brand {
-  font-size: 10px;
-  letter-spacing: 0.16em;
+  font-size: 8.5px;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.72);
 }
 .reel-title {
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
-  line-height: 1.3;
-  margin-top: 3px;
+  line-height: 1.25;
+  margin-top: 2px;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1024px) {
+  .reel-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (max-width: 640px) {
   .reel-grid {
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: auto;
-    height: auto;
-  }
-  .reel-grid .reel-card {
-    grid-column: span 1 !important;
-    grid-row: auto !important;
-    aspect-ratio: 9 / 15;
-  }
-  .reel-grid .r0 {
-    grid-column: span 2 !important;
-    aspect-ratio: 9 / 13 !important;
   }
 }
 
@@ -807,7 +787,7 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
   }
 }
 .archive-grid-photo .topic-card { aspect-ratio: 4 / 3; }
-.archive-grid-reel .reel-card { aspect-ratio: 9 / 15.5; }
+.archive-grid-reel .reel-card { aspect-ratio: 9 / 16; }
 
 /* ── Section 02: About — Full 11-Item Clean Collage + Option A Swiss Bio + Business Cards ── */
 .about-section {
