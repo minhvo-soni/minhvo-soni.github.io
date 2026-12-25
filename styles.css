@@ -586,8 +586,8 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
 .photo-masonry .t6 { grid-column: span 5; grid-row: span 1; }
 .photo-masonry .t7 { grid-column: span 7; grid-row: span 1; }
 .photo-masonry .t7 img { object-position: 50% 40%; }
-.photo-masonry .t8 { grid-column: span 8; grid-row: span 1; }
-.photo-masonry .t9 { grid-column: span 4; grid-row: span 1; }
+.photo-masonry .t8 { grid-column: 1 / span 8; grid-row: 5 / span 1; }
+.photo-masonry .t9 { grid-column: 1 / span 4; grid-row: 6 / span 1; }
 .photo-masonry .t9 img {
   object-position: 83% 77%;
   transform-origin: 83% 77%;
@@ -596,9 +596,10 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
 .photo-masonry .t9:hover img {
   transform: scale(1.09);
 }
-.photo-masonry .t10 { grid-column: span 5; grid-row: span 1; }
+.photo-masonry .t10 { grid-column: 5 / span 4; grid-row: 6 / span 1; }
 .photo-masonry .t10 img { object-position: 5% 53%; }
-.photo-masonry .t11 { grid-column: span 7; grid-row: span 1; }
+.photo-masonry .t11 { grid-column: 9 / span 4; grid-row: 5 / span 2; }
+.photo-masonry .t11 img { object-position: 48% 48%; }
 
 .topic-card img {
   width: 100%;
@@ -651,12 +652,12 @@ body:not(.theme-light) .eclipse-toggle .ec-bite {
     grid-auto-rows: 170px;
   }
   .photo-masonry .topic-card {
-    grid-column: span 1;
-    grid-row: span 1;
+    grid-column: auto / span 1;
+    grid-row: auto / span 1;
   }
   .photo-masonry .t0 {
-    grid-column: span 2;
-    grid-row: span 2;
+    grid-column: auto / span 2;
+    grid-row: auto / span 2;
   }
 }
 
@@ -1001,7 +1002,7 @@ body.theme-light .bc-card:hover {
 .bc-dark {
   width: 100%;
   height: 100%;
-  background: #141414;
+  background: #111111;
   color: #F5F4F0;
   border: 1px solid rgba(255, 255, 255, 0.14);
   padding: clamp(16px, 2.2vw, 22px) clamp(20px, 2.6vw, 28px);
@@ -1094,8 +1095,11 @@ body.theme-light .bc-card:hover {
   letter-spacing: -0.01em;
 }
 .bc-light-role {
-  font-weight: 400;
-  color: rgba(17, 17, 17, 0.68);
+  font-weight: 500;
+  font-size: clamp(7px, 0.8vw, 8.5px);
+  letter-spacing: 0.36em;
+  text-transform: uppercase;
+  color: rgba(17, 17, 17, 0.62);
 }
 
 /* ── Section 03: Contact Strip & Footer ── */
